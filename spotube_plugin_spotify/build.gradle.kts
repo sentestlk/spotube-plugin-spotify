@@ -1,4 +1,4 @@
-/*
+﻿/*
  * Copyright (C) 2026 Sonic Liberation
  *
  * This program is free software: you can redistribute it and/or modify
@@ -35,7 +35,7 @@ plugins {
 
 spotubePlugin {
     name = "Spotify"
-    version = "1.2.0"
+    version = "1.2.5"
     apiVersion = "0.2.0"
     description = "Spotify metadata and scrobbling plugin for Spotube"
     author = "Sonic Liberation"
